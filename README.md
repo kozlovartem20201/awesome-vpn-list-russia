@@ -38,6 +38,7 @@
   - [EasyVPN](#easyvpn)
   - [Connecta VPN](#connecta-vpn)
   - [EndorVPN](#endorvpn)
+  - [Ficus VPN](#ficus-vpn)
 - [Telegram-боты с VPN-ключами](#-telegram-боты-с-vpn-ключами)
 - [VPN, которые работают с оговорками](#-vpn-которые-работают-с-оговорками)
 - [VPN, которые не работают в России](#-vpn-которые-не-работают-в-россии)
@@ -77,6 +78,7 @@
 | **[EasyVPN](https://easy2vpn.ru/)** | VLESS Reality, серверы в Казахстане и Нидерландах, безлимитный трафик, 1 устройство, оплата картой МИР и СБП, ключ на email или в Telegram-боте. | 299₽ | 1290₽ |
 | **[Connecta VPN](https://connecta.su)** | VLESS + Reality, серверы в 5 странах, безлимитный трафик, 3 устройства в подписке. От 180 ₽ в месяц, 7 дней бесплатно, оплата картой МИР и криптовалютой. | 180₽ | 1510₽ |
 | **[EndorVPN](https://endorvpn.com/ru)** | Собственные приложения для Windows, macOS, iOS и Android, протоколы VLESS, Hysteria2 и Shadowsocks, бесплатный тариф. Работа в России заявлена на тарифе Unlimited: 35+ стран, до 10 устройств. | €6.99 | €35.99 |
+| **[Ficus VPN](https://t.me/ficusvpnbot)** | VPN в Telegram-боте на VLESS Reality (TCP и XHTTP), серверы в Нидерландах. Обычная подписка для клиентов Xray, в Happ и Clash-клиентах российские сайты идут напрямую. | 270₽ | 2160₽ |
 
 <!-- services:end -->
 
@@ -446,6 +448,22 @@ EndorVPN принадлежит австрийской компании ReadPart
 - **Оплата:** иностранные карты, Apple Pay, Google Pay, криптовалюта, Telegram Stars
 - **Цены:** Unlimited — €6.99 в месяц или €35.99 в год; Pro — €3.99 в месяц или €23.99 в год; Basic — бесплатно
 - **Политика конфиденциальности:** [endorvpn.com/ru/privacy-policy](https://endorvpn.com/ru/privacy-policy)
+
+---
+
+### Ficus VPN
+
+**Сайт:** [t.me/ficusvpnbot](https://t.me/ficusvpnbot)
+
+Всё управление идёт через Telegram-бота: после /start сразу выдаётся пробная подписка, а страница подключения подбирает клиент под устройство (Happ, v2RayTun, Hiddify, FlClashX, OneXray и другие) и добавляет подписку одной кнопкой. Используется VLESS Reality поверх TCP и XHTTP, порты в подписке периодически меняются. Подписка обычная, не привязана к одному приложению. В Happ и Clash-клиентах российские сайты идут напрямую, VPN можно не выключать. Журналы соединений на серверах выключены. Оплата звёздами Telegram или криптовалютой (USDT, TON), без карты и персональных данных.
+
+**Ключевые характеристики:**
+- **Протоколы:** VLESS Reality, VLESS/VMess/Trojan
+- **Платформы:** Android, iOS, Windows, macOS, Linux, сторонние клиенты по ключу или подписке
+- **Бесплатный доступ:** 3 дня и 5 ГБ, срок идёт с первого подключения
+- **Оплата:** криптовалюта, Telegram Stars
+- **Цены:** 270₽ в месяц, 2160₽ в год
+- **Политика конфиденциальности:** [sub.3ig.dev/connect/privacy.html](https://sub.3ig.dev/connect/privacy.html)
 
 ---
 
