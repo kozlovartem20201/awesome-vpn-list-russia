@@ -38,6 +38,7 @@
   - [EasyVPN](#easyvpn)
   - [Connecta VPN](#connecta-vpn)
   - [EndorVPN](#endorvpn)
+  - [Amnis](#amnis)
 - [Telegram-боты с VPN-ключами](#-telegram-боты-с-vpn-ключами)
 - [VPN, которые работают с оговорками](#-vpn-которые-работают-с-оговорками)
 - [VPN, которые не работают в России](#-vpn-которые-не-работают-в-россии)
@@ -77,6 +78,7 @@
 | **[EasyVPN](https://easy2vpn.ru/)** | VLESS Reality, серверы в Казахстане и Нидерландах, безлимитный трафик, 1 устройство, оплата картой МИР и СБП, ключ на email или в Telegram-боте. | 299₽ | 1290₽ |
 | **[Connecta VPN](https://connecta.su)** | VLESS + Reality, серверы в 5 странах, безлимитный трафик, 3 устройства в подписке. От 180 ₽ в месяц, 7 дней бесплатно, оплата картой МИР и криптовалютой. | 180₽ | 1510₽ |
 | **[EndorVPN](https://endorvpn.com/ru)** | Собственные приложения для Windows, macOS, iOS и Android, протоколы VLESS, Hysteria2 и Shadowsocks, бесплатный тариф. Работа в России заявлена на тарифе Unlimited: 35+ стран, до 10 устройств. | €6.99 | €35.99 |
+| **[Amnis](https://amnis.speedtestrun.surf)** | VLESS Reality, один ключ до 10 устройств, клиенты Happ и Incy, оплата картами РФ (СБП QR), Telegram Stars и криптой, Premium 7 дней бесплатно. | 199₽ | 1490₽ |
 
 <!-- services:end -->
 
@@ -446,6 +448,22 @@ EndorVPN принадлежит австрийской компании ReadPart
 - **Оплата:** иностранные карты, Apple Pay, Google Pay, криптовалюта, Telegram Stars
 - **Цены:** Unlimited — €6.99 в месяц или €35.99 в год; Pro — €3.99 в месяц или €23.99 в год; Basic — бесплатно
 - **Политика конфиденциальности:** [endorvpn.com/ru/privacy-policy](https://endorvpn.com/ru/privacy-policy)
+
+---
+
+### Amnis
+
+**Сайт:** [amnis.speedtestrun.surf](https://amnis.speedtestrun.surf) | **Telegram:** [@Amnis_vpn_bot](https://t.me/Amnis_vpn_bot)
+
+Amnis — сетевая инфраструктура для работы с AI-инструментами (ChatGPT, Claude, Gemini) со стабильных зарубежных адресов. Что внутри: - Протокол VLESS Reality (XRay), один ключ на до 10 устройств. - Официальные клиенты Happ и Incy: Android, iOS, Windows, macOS, Linux, Android TV. - Оплата: карты РФ (СБП по QR), Telegram Stars, криптовалюта. Первый месяц — 99₽. - Пробный Premium 7 дней и бесплатный тариф FREE. - Публичная политика конфиденциальности: сроки хранения зафиксированы (резервные копии не дольше 90 дней), удаление по запросу через поддержку. - Поддержка в Telegram — кнопка на сайте и в боте.
+
+**Ключевые характеристики:**
+- **Протоколы:** VLESS Reality, Hysteria2/TUIC
+- **Платформы:** Android, iOS, Windows, macOS, Linux, Android TV, сторонние клиенты по ключу или подписке
+- **Бесплатный доступ:** Premium 7 дней бесплатно, тариф FREE без ограничения по времени
+- **Оплата:** российские карты (МИР), СБП, криптовалюта, Telegram Stars
+- **Цены:** 199₽ в месяц, 1490₽ в год
+- **Политика конфиденциальности:** [amnis.speedtestrun.surf/privacy](https://amnis.speedtestrun.surf/privacy/)
 
 ---
 
