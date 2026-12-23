@@ -645,6 +645,7 @@ DPI анализирует не только заголовки сетевых �
 ## 📚 Полезные ресурсы
 
 - [Amnezia VPN на GitHub](https://github.com/amnezia-vpn/amnezia-client) — открытый исходный код клиента Amnezia.
+- [AmneziaWG: генератор конфигов и ручная настройка сервера (англ.)](https://www.vpnsmith.com/en/blog/amneziawg-self-host-dpi-2026): что делают параметры Jc, Jmin, Jmax, S1–S4, H1–H4 и I1–I5, какие из них должны совпадать на сервере и клиенте, установка awg на VPS без приложения Amnezia.
 - [Outline VPN на GitHub](https://github.com/Jigsaw-Code/outline-server) — открытый исходный код Outline.
 - [Orden Android client на GitHub](https://github.com/tsyrenov1987/orden-android-client) — открытый исходный код Android-клиента Orden (sing-box, VLESS-Reality + Hysteria2).
 - [Tor Project](https://www.torproject.org/) — официальный сайт Tor Browser.
