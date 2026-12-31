@@ -38,6 +38,7 @@
   - [EasyVPN](#easyvpn)
   - [Connecta VPN](#connecta-vpn)
   - [EndorVPN](#endorvpn)
+  - [Breez Node](#breez-node)
 - [Telegram-боты с VPN-ключами](#-telegram-боты-с-vpn-ключами)
 - [VPN, которые работают с оговорками](#-vpn-которые-работают-с-оговорками)
 - [VPN, которые не работают в России](#-vpn-которые-не-работают-в-россии)
@@ -77,6 +78,7 @@
 | **[EasyVPN](https://easy2vpn.ru/)** | VLESS Reality, серверы в Казахстане и Нидерландах, безлимитный трафик, 1 устройство, оплата картой МИР и СБП, ключ на email или в Telegram-боте. | 299₽ | 1290₽ |
 | **[Connecta VPN](https://connecta.su)** | VLESS + Reality, серверы в 5 странах, безлимитный трафик, 3 устройства в подписке. От 180 ₽ в месяц, 7 дней бесплатно, оплата картой МИР и криптовалютой. | 180₽ | 1510₽ |
 | **[EndorVPN](https://endorvpn.com/ru)** | Собственные приложения для Windows, macOS, iOS и Android, протоколы VLESS, Hysteria2 и Shadowsocks, бесплатный тариф. Работа в России заявлена на тарифе Unlimited: 35+ стран, до 10 устройств. | €6.99 | €35.99 |
+| **[Breez Node](https://ru.breeznode.com/)** | VLESS Reality (XTLS-Vision) с оплатой по трафику без подписки: несгораемые пакеты от 50 ГБ за USDT (TRC20), стандартная подписка для 17 клиентов, серверы в Европе и США. | $6 | — |
 
 <!-- services:end -->
 
@@ -446,6 +448,22 @@ EndorVPN принадлежит австрийской компании ReadPart
 - **Оплата:** иностранные карты, Apple Pay, Google Pay, криптовалюта, Telegram Stars
 - **Цены:** Unlimited — €6.99 в месяц или €35.99 в год; Pro — €3.99 в месяц или €23.99 в год; Basic — бесплатно
 - **Политика конфиденциальности:** [endorvpn.com/ru/privacy-policy](https://endorvpn.com/ru/privacy-policy)
+
+---
+
+### Breez Node
+
+**Сайт:** [ru.breeznode.com](https://ru.breeznode.com/) | **Telegram:** [@UseBreezBot](https://t.me/UseBreezBot)
+
+Breez Node работает по модели pay-as-you-go без ежемесячной подписки: пользователь покупает несгораемый пакет трафика от 50 ГБ за USDT (TRC20) и расходует его без ограничения по сроку. Вместо проприетарного клиента выдаётся стандартная подписка VLESS + XTLS-Vision + REALITY (uTLS Chrome) для Happ, v2RayTun, Hiddify, v2rayN, v2rayNG, Shadowrocket, Sing-box, Mihomo и роутеров OpenWrt и Keenetic. Для пользователей из РФ работает отдельное зеркало и Telegram-бот с бесплатным тестом 2 ГБ на 7 дней без карты. Сервис рассчитан на стандартный DPI и ТСПУ и честно не заявляет обход жёстких белых списков только с .ru.
+
+**Ключевые характеристики:**
+- **Протоколы:** VLESS Reality
+- **Платформы:** Android, iOS, Windows, macOS, Linux, Android TV, роутеры, сторонние клиенты по ключу или подписке
+- **Бесплатный доступ:** 2 ГБ на 7 дней бесплатно, без карты и подписки
+- **Оплата:** криптовалюта
+- **Цены:** $6 в месяц
+- **Политика конфиденциальности:** [breeznode.com/privacy.html](https://breeznode.com/privacy.html)
 
 ---
 
